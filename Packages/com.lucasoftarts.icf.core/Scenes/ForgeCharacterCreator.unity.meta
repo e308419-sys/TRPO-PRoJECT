@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0cd3a53bbb854bc19a4cc362120c4304
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 436268
+  packageName: 2D Infinite Character Forge - Starter Pack
+  packageVersion: 1.31
+  assetPath: Packages/com.lucasoftarts.icf.core/Scenes/ForgeCharacterCreator.unity
+  uploadId: 1088294

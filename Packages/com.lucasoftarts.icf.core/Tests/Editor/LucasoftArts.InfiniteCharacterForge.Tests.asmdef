@@ -1,0 +1,28 @@
+{
+    "name": "LucasoftArts.InfiniteCharacterForge.Tests",
+    "rootNamespace": "LucasoftArts.InfiniteCharacterForge.Tests",
+    "references": [
+        "LucasoftArts.InfiniteCharacterForge.Runtime",
+        "LucasoftArts.InfiniteCharacterForge.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS",
+        "ICF_TEST_FRAMEWORK"
+    ],
+    "versionDefines": [
+        { "name": "com.unity.test-framework", "expression": "", "define": "ICF_TEST_FRAMEWORK" }
+    ],
+    "noEngineReferences": false
+}

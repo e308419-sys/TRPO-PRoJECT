@@ -1,0 +1,8 @@
+{
+  "name": "com.lucasoftarts.icf.core",
+  "version": "1.3.1",
+  "displayName": "Infinite Character Forge Core",
+  "description": "Procedural six-direction pixel characters: every race, the stick, all animations, quality, prostheses, mutations, zombies and ghosts. Themes add gear on top.",
+  "unity": "6000.0",
+  "author": { "name": "Lucasoft Arts" }
+}

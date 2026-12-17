@@ -1,0 +1,14 @@
+{
+    "name": "LucasoftArts.InfiniteCharacterForge.Runtime",
+    "rootNamespace": "LucasoftArts.InfiniteCharacterForge",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -289,7 +289,13 @@ public class MenuManager : MonoBehaviour
     {
         if (!ProgressStore.HasProgress) return;
 
-        StartLevel(ProgressStore.CurrentLevel);
+        // Если следующий уровень ещё не добавлен в Build Settings,
+        // «Продолжить» перезапускает последний доступный уровень.
+        int level = Mathf.Clamp(ProgressStore.CurrentLevel, 1, ProgressStore.LevelCount);
+        while (level > 1 && !IsSceneInBuild("Level" + level))
+            level--;
+
+        StartLevel(level);
     }
 
     public void StartLevel(int level)

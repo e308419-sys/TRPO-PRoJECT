@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: cf86c89295b846eebaca603a715ad9fb
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 436268
+  packageName: 2D Infinite Character Forge - Starter Pack
+  packageVersion: 1.31
+  assetPath: Packages/com.lucasoftarts.icf.core/Runtime/Shaders/ForgeSpriteUnlitEmissive.shader
+  uploadId: 1088294

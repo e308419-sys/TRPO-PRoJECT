@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 6515dfd32c16b5a4ea8e571ae28c9fae
+AssetOrigin:
+  serializedVersion: 1
+  productId: 436268
+  packageName: 2D Infinite Character Forge - Starter Pack
+  packageVersion: 1.31
+  assetPath: Packages/com.lucasoftarts.icf.core/Editor/ForgePrefabExporter.cs
+  uploadId: 1088294

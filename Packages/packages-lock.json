@@ -10,6 +10,12 @@
       },
       "hash": "44f072f8f27042ce4f1d6642d8db7e5b11762247"
     },
+    "com.lucasoftarts.icf.core": {
+      "version": "file:com.lucasoftarts.icf.core",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.unity.2d.animation": {
       "version": "16.0.1",
       "depth": 0,

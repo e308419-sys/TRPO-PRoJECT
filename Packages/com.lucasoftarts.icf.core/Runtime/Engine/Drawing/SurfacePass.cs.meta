@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: cd876f8f7aeeaf14c9d98575a1e89005
+AssetOrigin:
+  serializedVersion: 1
+  productId: 436268
+  packageName: 2D Infinite Character Forge - Starter Pack
+  packageVersion: 1.31
+  assetPath: Packages/com.lucasoftarts.icf.core/Runtime/Engine/Drawing/SurfacePass.cs
+  uploadId: 1088294

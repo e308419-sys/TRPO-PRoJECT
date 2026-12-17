@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b64cf2f3e409fea4885d0c857dba5c72
+AssetOrigin:
+  serializedVersion: 1
+  productId: 436268
+  packageName: 2D Infinite Character Forge - Starter Pack
+  packageVersion: 1.31
+  assetPath: Packages/com.lucasoftarts.icf.core/Runtime/Engine/Core/PngWriter.cs
+  uploadId: 1088294

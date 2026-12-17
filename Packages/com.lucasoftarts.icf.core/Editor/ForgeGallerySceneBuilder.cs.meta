@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0418c3564973434f99ff5fa442a0cc31
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 436268
+  packageName: 2D Infinite Character Forge - Starter Pack
+  packageVersion: 1.31
+  assetPath: Packages/com.lucasoftarts.icf.core/Editor/ForgeGallerySceneBuilder.cs
+  uploadId: 1088294

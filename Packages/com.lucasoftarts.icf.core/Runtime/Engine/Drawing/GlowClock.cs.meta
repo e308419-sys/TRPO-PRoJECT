@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 052c7c2df28afa54084222adbc1e0e18
+AssetOrigin:
+  serializedVersion: 1
+  productId: 436268
+  packageName: 2D Infinite Character Forge - Starter Pack
+  packageVersion: 1.31
+  assetPath: Packages/com.lucasoftarts.icf.core/Runtime/Engine/Drawing/GlowClock.cs
+  uploadId: 1088294
